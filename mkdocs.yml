@@ -1,0 +1,41 @@
+site_name: Drive Rec サポート
+site_description: Drive Rec - ドライブレコーダーアプリのサポートサイト
+site_author: MaSuCcHI
+site_url: https://masucchi.github.io/driving-log/
+
+theme:
+  name: material
+  language: ja
+  palette:
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: ダークモードに切り替え
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: ライトモードに切り替え
+  features:
+    - navigation.instant
+    - navigation.top
+
+nav:
+  - ホーム: index.md
+  - プライバシーポリシー: privacy-policy.md
+  - 利用規約: terms-of-service.md
+  - お問い合わせ: contact.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/MaSuCcHI/driving-log
